@@ -1,0 +1,8 @@
+# Generated tracker views — rebuilt locally by tools/Generate-TrackerViews.ps1.
+# These embed absolute machine paths, your username, and local Codex session
+# pointers, so they are NOT committed. A sanitized demo is checked in as
+# dashboard.sample.html instead.
+dashboard.html
+PROJECT_INDEX.md
+project_index.csv
+coverage_report.md

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Project Tracker"
+  short_description: "Maintain YAML project records"
+  default_prompt: "Use $project-tracker to update or create the project tracker record for this work."
+
+policy:
+  allow_implicit_invocation: true

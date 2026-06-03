@@ -1,0 +1,25 @@
+tracker_id: replace-with-canonical-id
+title: Replace With Project Title
+canonical_record: '<tracker-root>/projects/replace-with-canonical-id.yaml'
+registration_scope: canonical_project
+project_role: code
+status: pending_triage
+project_root: 'relative/path/to/project'
+related_project_roots:
+source_roots:
+artifact_root: 'relative/or/absolute/path/to/artifacts'
+related_artifact_roots:
+entry_points:
+  - 'replace_with_primary_entry_point'
+generated_data_refs:
+metadata_refs:
+figure_source_refs:
+figure_raster_refs:
+figure_vector_refs:
+report_refs:
+log_refs:
+validation_refs:
+other_artifact_refs:
+owner_notes:
+  - 'Reusable code and generated artifacts should have clearly separated roots when practical.'
+last_reviewed: 2026-01-01

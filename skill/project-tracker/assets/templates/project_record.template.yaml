@@ -1,0 +1,42 @@
+id: replace-with-stable-id
+title: Replace With Project Title
+status: pending_triage
+confidence: low
+updated: 2026-01-01
+summary: "One-sentence summary of what this project/workstream is and why it matters."
+code_intent: "What the reusable code or workflow exists to do."
+project_root: 'relative/path/to/project'
+related_project_roots:
+source_roots:
+artifact_root: 'relative/or/absolute/path/to/artifacts'
+related_artifact_roots:
+self_registration_paths:
+parent_record:
+tags:
+  - replace-with-tag
+aliases:
+confirmed_code_paths:
+possible_code_paths:
+artifact_paths:
+code_refs:
+  - 'relative/path/from/project_root/to/entry_point.py'
+generated_data_refs:
+metadata_refs:
+figure_source_refs:
+figure_raster_refs:
+figure_vector_refs:
+report_refs:
+log_refs:
+validation_refs:
+other_artifact_refs:
+root_scripts:
+entry_points:
+  - 'command, script, notebook, app, or workflow name'
+manual_run_commands:
+expected_inputs:
+expected_outputs:
+dependencies:
+session_refs:
+  - 'YYYY-MM-DD | session-or-thread-id | short thread name | concise provenance summary'
+cleanup_notes:
+related_records:
